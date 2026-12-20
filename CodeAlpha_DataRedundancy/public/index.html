@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Redundancy Removal System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Data Redundancy Removal System</h1>
+        <p>Detect duplicates. Validate data. Store unique records.</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Add New Record</h2>
+
+            <form id="recordForm">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <input type="text" id="phone" placeholder="Phone Number">
+
+                <button type="submit">Add Record</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="card">
+            <div class="record-header">
+                <h2>Stored Records</h2>
+                <button id="refreshBtn">Refresh</button>
+            </div>
+
+            <h3>Total Records: <span id="totalRecords">0</span></h3>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                        </tr>
+                    </thead>
+                    <tbody id="recordsTable"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
